@@ -824,6 +824,7 @@ progBtn.onclick=()=>{
   renderResults(true);
 };
 tabsEl.appendChild(progBtn);
+tabsEl.insertAdjacentHTML('beforeend','<a class="tab-btn" href="plan.html" style="text-decoration:none;display:inline-block">📋<small>Plan</small></a>');
 
 /* Wire up set-logging (delegated, attached once) and sync any pending rows */
 initLog();
